@@ -184,7 +184,11 @@ erDiagram
 
 - [Architecture and table design](docs/architecture-and-data-model.md)
 - [Scoring and validation notes](docs/scoring-and-validation.md)
+- [Implementation notes](docs/implementation-notes.md)
+- [Portfolio presentation notes](docs/portfolio-presentation.md)
 - [Screenshots guide](assets/screenshots/README.md)
+- [Canva carousel content](marketing/canva-carousel.md)
+- [LinkedIn announcement draft](marketing/linkedin-announcement.md)
 
 ---
 
